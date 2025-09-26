@@ -1,0 +1,34 @@
+Exercici 1: 1.5/2
+(a) 1/1
+(b) 0.5/1 
+  Sembla que la intuició és correcta però la fórmula està malament:
+preu_final_pagat = (nombre_entrades - nombre_entrades_retornades) * (preu_entrada * percentatge/100)
+
+    El càlcul es: 
+preu_final_pagat = nombre_entrades*preu_entrada - nombre_entrades_retornadespreu_entrada * percentatge/100
+
+  Fixa't que és diferent.. primer has de calcular tot el que has pagat, i després restar-li el que et retornen.
+
+
+Exercici 2: 1/1.5
+  Es demanava per poblacio=1000, no poblacio = 100.
+
+  infectats_finals = infectats_inicials + (poblacio - infectats_inicials) * (1 - (1 -taxa_contagi)**5)
+
+  A més, la gràcia d'usar variables es posar-les totes a la fórmula, i en aquest cas els dies (5 dies) els has posat directament a la formula. S'hauria d'haver escrit:
+    
+  infectats_finals = infectats_inicials + (poblacio - infectats_inicials) * (1 - (1 -taxa_contagi)**dies)
+
+  El motiu és el següent, si tu ara vols canviar i saber quants infectats hi haurà en 230 dies, només cal anar a la declaració de la variable , i canviar aquell valor. Si fiques els valors directament a la fórmula, 
+  llavors has d'anar a la fórmula explícitament i canviar-ho. Si només hi ha una fórmula, ok, seria pràctic.. però imagina que tens un codi amb mil línies de codi, i és un paràmetre que utilitzes molt recurrentment.
+  Si fiques el paràmetre directament a tots llocs, quan vols fer un canvi et vols morir. En canvi, si utilitzes la variable, llavors només cal canviar-la al principi, i ja està. 
+
+Exercici 3: 1.5/1.5
+
+Exercici 4: 4/4
+
+
+Github: 1/1
+Jupyter: 1/1
+
+Nota final: 10/11 --> 9.09
